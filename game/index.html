@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upfall Isle — an upside-down voxel sandbox</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #050a14;
+  }
+  body {
+    display: grid;
+    place-items: center;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    object-fit: contain;
+    touch-action: none;
+    cursor: crosshair;
+    background: #071120;
+    image-rendering: auto;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Upfall Isle: a floating island hangs above the sky, gravity pulls upward, and you walk on the island's underside mining sky-gems"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
